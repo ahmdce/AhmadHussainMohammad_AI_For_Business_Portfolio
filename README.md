@@ -22,4 +22,5 @@ I used generative AI as a learning and review aid to clarify concepts, troublesh
 7. [Project 7 – Chapter 16: Natural Language Processing](https://drive.google.com/file/d/1dolrSbBKJJ9hbquWX2gMnm8KN33X_Iwo/view?usp=sharing)<br>
 <br>
 ## Link to the Project Notebooks<br>
-The links above open the corresponding project notebooks in Google Drive. The portfolio folder is named **AI_For_Business**.<br>
+[Open the AI_For_Business portfolio folder in Google Drive](https://drive.google.com/drive/u/0/folders/1FH8KbZEXpUEPgZrKZfpie4dOpPyHiOHt)<br>
+The links above open the corresponding project notebooks in Google Drive.<br>
